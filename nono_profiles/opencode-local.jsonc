@@ -35,7 +35,8 @@
       "~/bin",
       "~/IdeaProjects",
       "~/development",
-      "~/.bashrc.d"
+      "~/.bashrc.d",
+      "~/.opencode/databear-ai"
     ],
     "read_file": [
       "~/.claude/CLAUDE.md",
